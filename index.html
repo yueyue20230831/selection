@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Central ITK Dashboard</title>
+    <style>
+        body {
+            font-family: 'Amazon Ember', 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #ff9900 0%, #ff6600 100%);
+            color: white;
+            text-align: center;
+            padding: 50px;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        .dashboard-link {
+            display: inline-block;
+            background: white;
+            color: #ff6600;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin: 20px 0;
+            transition: transform 0.2s;
+        }
+        .dashboard-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        .loading {
+            margin: 20px 0;
+            font-size: 1.1rem;
+        }
+    </style>
+    <script>
+        // 3秒后自动跳转
+        setTimeout(function() {
+            window.location.href = './amazon-central-itk-dashboard-real-asin-f2.html';
+        }, 3000);
+        
+        // 倒计时显示
+        let countdown = 3;
+        function updateCountdown() {
+            const element = document.getElementById('countdown');
+            if (element) {
+                element.textContent = countdown;
+                countdown--;
+                if (countdown >= 0) {
+                    setTimeout(updateCountdown, 1000);
+                }
+            }
+        }
+        
+        window.onload = function() {
+            updateCountdown();
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Amazon Central ITK Dashboard</h1>
+        <div class="loading">
+            <p>正在跳转到Dashboard...</p>
+            <p><span id="countdown">3</span> 秒后自动跳转</p>
+        </div>
+        <a href="./amazon-central-itk-dashboard-real-asin-f2.html" class="dashboard-link">
+            立即访问 Dashboard
+        </a>
+        <p style="margin-top: 30px; opacity: 0.8;">
+            📊 ITK数据分析 | 🔍 F2数据集成 | 📱 响应式设计
+        </p>
+    </div>
+</body>
+</html>
